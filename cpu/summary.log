@@ -1,0 +1,15 @@
+Round 1 completed (rust python)
+Round 2 completed (python rust)
+Round 3 completed (rust python)
+Round 4 completed (python rust)
+Round 5 completed (rust python)
+Medians across five runs. Latencies in microseconds.
+workload      Python/s    Rust/s   ratio    Python p50/p95/p99         Rust p50/p95/p99
+simple         620,807  1,774,054  2.858x     1.54     1.92     2.17     0.50     0.75     0.79
+nested         211,613    560,294  2.648x     4.62     6.21     6.83     1.79     2.25     2.46
+sentences      262,014    669,251  2.554x     2.75     6.33     7.58     1.12     2.54     3.00
+documents        4,438     12,058  2.717x   222.62   242.75   254.33    81.67    91.21    99.58
+invalid        691,992  2,100,018  3.035x     1.79     2.00     2.33     0.54     0.62     0.67
+ordinary        14,346     14,381  1.002x    70.62    80.00    94.46    70.00    79.92    98.21
+Median peak RSS in MiB: 39.81 41.39
+All shared fixture outputs matched.
